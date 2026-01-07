@@ -1,0 +1,39 @@
+/* Fuente principal y títulos */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f2f2f2;
+}
+
+h1, h2 {
+    font-family: 'Pacifico', cursive;
+    color: #0d6efd; 
+}
+
+/* Secciones */
+section {
+    padding: 20px 0;
+}
+
+/* Imágenes y videos */
+img, video {
+    border: 2px solid #ddd;
+    padding: 5px;
+    background-color: white;
+}
+
+/* Logo */
+.logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 1.2rem;
+}
+
+/* Formulario */
+form input, form textarea {
+    border-radius: 5px;
+}
+
+/* Footer */
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}

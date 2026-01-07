@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primer Sitio Web</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Pacifico&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="bg-primary text-white py-3 mb-4 shadow-sm">
+        <div class="container d-flex justify-content-between align-items-center">
+            <!-- Logo -->
+            <div class="d-flex align-items-center gap-2">
+                <div class="logo rounded-circle bg-white text-primary fw-bold d-flex justify-content-center align-items-center" style="width:40px; height:40px;">
+                    AR
+                </div>
+                <h1 class="h3 m-0">Agustin Rossi's Website</h1>
+            </div>
+            <!-- Navegación -->
+            <nav>
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link text-white" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#galeria">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main -->
+    <main class="container">
+        <!-- Sección 1: Bienvenida -->
+        <section id="inicio" class="mb-5 text-center">
+            <h2>¡Hola! Bienvenidos</h2>
+            <p>Este es mi primer sitio web usando HTML, CSS y Bootstrap. Estoy aprendiendo y probando mis ideas.</p>
+            <img src="images/wallpaper.jpg" alt="Fondo amigable" class="img-fluid rounded shadow-sm mt-3">
+        </section>
+
+        <!-- Sección 2: Galería multimedia -->
+        <section id="galeria" class="mb-5">
+            <h2 class="text-center mb-4">Galería Multimedia</h2>
+            <div class="row text-center">
+                <div class="col-md-4 mb-3">
+                    <img src="images/imagen-prueba.jpg" alt="Imagen de ejemplo" class="img-fluid rounded shadow-sm">
+                </div>
+                <div class="col-md-4 mb-3">
+                    <video controls class="w-100 rounded shadow-sm">
+                        <source src="videos/calm-video.mp4" type="video/mp4">
+                        Tu navegador no soporta el video.
+                    </video>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <audio controls class="w-100">
+                        <source src="audios/djo-deleteya.mp3" type="audio/mpeg">
+                        Tu navegador no soporta el audio.
+                    </audio>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 3: Formulario de contacto -->
+        <section id="contacto" class="mb-5">
+            <h2 class="text-center mb-4">Contacto</h2>
+            <p class="text-center">Si querés enviarme un mensaje, completá el formulario y te responderé pronto.</p>
+            <form action="#" method="post" class="mx-auto shadow-sm p-4 rounded bg-light" style="max-width: 500px;">
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label for="mensaje" class="form-label">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" class="form-control" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white text-center py-3 shadow-sm">
+        <p>© 2026 Mi Primer Sitio Web - Hecho con garra</p>
+    </footer>
+
+    <!-- Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
